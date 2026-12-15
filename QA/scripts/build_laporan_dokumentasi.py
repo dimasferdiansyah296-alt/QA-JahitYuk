@@ -579,10 +579,13 @@ def stage_lampiran(doc, anchor):
     heading_before(anchor, "Link Video Demonstrasi Aplikasi", 2)
     body_before(anchor,
         "Video demonstrasi aplikasi dihasilkan melalui perekaman otomatis menggunakan Playwright "
-        "(durasi 2 menit 4 detik, resolusi 1280x720, 25 fps). Video tersedia dalam dua format: "
+        "(durasi 2 menit 4 detik, resolusi 1280x720, 25 fps). Video tersedia dalam dua format berkas: "
         "QA/demo/JAHITYUK_Demo_Aplikasi.mp4 (H.264, 1,8 MB) dan "
-        "QA/demo/JAHITYUK_Demo_Aplikasi.webm (VP9, 10,9 MB). Tautan video demonstrasi pada repositori "
-        "GitHub: https://github.com/dimasferdiansyah296-alt/QA-JahitYuk/blob/main/QA/demo/JAHITYUK_Demo_Aplikasi.mp4")
+        "QA/demo/JAHITYUK_Demo_Aplikasi.webm (VP9, 10,9 MB). "
+        "Tautan video demonstrasi (Google Drive, dapat langsung diputar): "
+        "https://drive.google.com/file/d/1h-Z7FBqLqnPc4HGBoOxG0mDci4iRRxIt/view?usp=drive_link . "
+        "Salinan berkas video juga tersedia pada repositori GitHub: "
+        "https://github.com/dimasferdiansyah296-alt/QA-JahitYuk/tree/main/QA/demo")
 
 
 # ---------------------------------------------------------------------------
