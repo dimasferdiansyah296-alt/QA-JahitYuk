@@ -581,8 +581,8 @@ def stage_lampiran(doc, anchor):
         "Video demonstrasi aplikasi dihasilkan melalui perekaman otomatis menggunakan Playwright "
         "(durasi 2 menit 4 detik, resolusi 1280x720, 25 fps). Video tersedia dalam dua format: "
         "QA/demo/JAHITYUK_Demo_Aplikasi.mp4 (H.264, 1,8 MB) dan "
-        "QA/demo/JAHITYUK_Demo_Aplikasi.webm (VP9, 10,9 MB). Tautan daring (apabila video diunggah): "
-        "[isi tautan video demonstrasi, jika ada].")
+        "QA/demo/JAHITYUK_Demo_Aplikasi.webm (VP9, 10,9 MB). Tautan video demonstrasi pada repositori "
+        "GitHub: https://github.com/dimasferdiansyah296-alt/QA-JahitYuk/blob/main/QA/demo/JAHITYUK_Demo_Aplikasi.mp4")
 
 
 # ---------------------------------------------------------------------------
